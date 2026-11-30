@@ -1,6 +1,6 @@
-# Cleithulhu Tech — Implementação de Controles de Segurança
+# Cleithulhu Tech - Implementação de Controles de Segurança
 
-Repositório de apoio técnico do projeto **SCTEC: Aperfeiçoar — Segurança da Informação [T1]**. Contém os scripts SQL e os módulos em TypeScript utilizados para mitigar as falhas de acesso, injeção de SQL e exposição de dados identificadas na operação da **Cleithulhu Tech**.
+Repositório de apoio técnico do projeto **SCTEC: Aperfeiçoar - Segurança da Informação [T1]**. Contém os scripts SQL e os módulos em TypeScript utilizados para mitigar as falhas de acesso, injeção de SQL e exposição de dados identificadas na operação da **Cleithulhu Tech**.
 
 ## Escopo Técnico
 
@@ -94,5 +94,5 @@ Todos os CPFs, e-mails, UUIDs e senhas utilizados nos scripts deste repositório
 
 ## Autor
 
-**Gustavo J. V. Maia** — Desenvolvedor Back-end  
-Orientação: Prof. Rafael Henrique Aguiar (SCTEC: Aperfeiçoar — Segurança da Informação [T1])
+**Gustavo J. V. Maia** - Desenvolvedor Back-end  
+Orientação: Prof. Rafael Henrique Aguiar (SCTEC: Aperfeiçoar - Segurança da Informação [T1])
