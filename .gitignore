@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+aws-credentials.json
+pix-secret.json
+*.sql.bak
+backup_*.sql
